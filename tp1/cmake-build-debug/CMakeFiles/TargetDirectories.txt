@@ -1,0 +1,3 @@
+/home/etudiants/CLionProjects/tp1/cmake-build-debug/CMakeFiles/tp1.dir
+/home/etudiants/CLionProjects/tp1/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/etudiants/CLionProjects/tp1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
